@@ -4,7 +4,7 @@ The total game time of the campaigns are 100+ sessions with a few hundred hours.
 
 **Currently in the repo:**
 
-* rule book
+* the book: rules, setting, skills, equipment, monsters, etc
 * 00 Dungeon of Testing
 * 00 Return of Uchly Namen
 * _06 Goblin Destiny_ << current campaing, not completed
