@@ -1,24 +1,22 @@
-The rule book and current adventure campaign is updated as I go.
+The rule book and current adventure campaign is updated as I go. I won't be pushing all minor local edits to the github pubdev branch.
 The older campaigns and adventures are uploaded when I have the time to start cleaning them out a bit.
-The game time of the campaigns are 100+ sessions with a few hundred hours.
+The total game time of the campaigns are 100+ sessions with a few hundred hours. We've been playing this on and off for many years, starting back in 2008.
 
 **Currently in the repo:**
 
-rule book
-
-00 Dungeon of Testing
-00 Return of Uchly Namen
-
-_06 Goblin Destiny_ << current campaing, not completed
+* rule book
+* 00 Dungeon of Testing
+* 00 Return of Uchly Namen
+* _06 Goblin Destiny_ << current campaing, not completed
 
 
 **Uploading later when I have the time**
-01 Dark Klan, Deep Cave, Rescue Nurensachs
-02a Overlord Orvar
-02b Edwin the Chromophobe
-03 Ottokar's Test Dungeon lvl1
-04 Destroy the Altar
-05 Turn Off the Light
+* 01 Dark Klan, Deep Cave, Rescue Nurensachs
+* 02a Overlord Orvar
+* 02b Edwin the Chromophobe
+* 03 Ottokar's Test Dungeon lvl1
+* 04 Destroy the Altar
+* 05 Turn Off the Light
 
 
 **maptool resources**
