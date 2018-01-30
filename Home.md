@@ -1,14 +1,16 @@
-The rule book and current adventure campaign is updated as I go. I won't be pushing all minor local edits to the github pubdev branch.
+Start with going through the basic rules, test it out on your players with quick solo sessions in the "Dungeon of Testing", then start with the "Return of Uchly Namen" campaign. The "Goblin Destiny" campaign is intended for experienced players handling multiple fragile goblins each. 
+
+Bring in more complex rules, skills, etc as you and your players get more comfortable. Add and remove until you find the right trade of between speed and complexity for your own gaming group.
+
+The rule book and current adventure campaign are updated as I go. I won't be pushing all minor local edits to the github pubdev branch.
 The older campaigns and adventures are uploaded when I have the time to start cleaning them out a bit.
 The total game time of the campaigns are 100+ sessions with a few hundred hours. We've been playing this on and off for many years, starting back in 2008.
 
 **Currently in the repo:**
-
 * the book: rules, setting, skills, equipment, monsters, etc
 * 00 Dungeon of Testing
 * 00 Return of Uchly Namen
-* _06 Goblin Destiny_ << current campaing, not completed
-
+* _06 Goblin Destiny_ << current campaign, not completed yet
 
 **Uploading later when I have the time**
 * 01 Dark Klan, Deep Cave, Rescue Nurensachs
