@@ -1,4 +1,4 @@
-Start with going through the basic rules, test it out on your players with quick solo sessions in the "Dungeon of Testing", then start with the "Return of Uchly Namen" campaign. The "Goblin Destiny" campaign is intended for experienced players handling multiple fragile goblins each. 
+Start with going through the basic rules, test it out on your players with quick solo sessions in the "Dungeon of Testing". Then go on with the "Return of Uchly Namen" campaign. I'll clean up and commit the later campaigns and adventures when I have the time. The "Goblin Destiny" campaign is not suitable for beginners. It's intended for experienced players handling multiple fragile goblins each.
 
 Bring in more complex rules, skills, etc as you and your players get more comfortable. Add and remove until you find the right trade of between speed and complexity for your own gaming group.
 
